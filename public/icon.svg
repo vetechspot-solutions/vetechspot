@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#0B0B0C" />
+  <defs>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6E27A" />
+      <stop offset="50%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#9A7220" />
+    </linearGradient>
+  </defs>
+  <path d="M126 178 L256 96 L386 178" fill="none" stroke="url(#gold)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="242" y="138" width="12" height="12" fill="url(#gold)" />
+  <rect x="258" y="138" width="12" height="12" fill="url(#gold)" />
+  <rect x="242" y="154" width="12" height="12" fill="url(#gold)" />
+  <rect x="258" y="154" width="12" height="12" fill="url(#gold)" />
+  <text x="256" y="294" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="136" letter-spacing="6" fill="url(#gold)">ZLH</text>
+  <line x1="120" y1="336" x2="392" y2="336" stroke="url(#gold)" stroke-width="4" opacity="0.85" />
+  <text x="256" y="384" text-anchor="middle" font-family="Georgia, serif" font-size="28" letter-spacing="8" fill="#F5F2EB">ZIOELITE</text>
+</svg>

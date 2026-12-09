@@ -1,0 +1,84 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  .dark body {
+    letter-spacing: 0.008em;
+  }
+}
+
+@keyframes goldSheen {
+  0% {
+    transform: translateX(-140%) skewX(-20deg);
+    opacity: 0;
+  }
+  25% {
+    opacity: 0.7;
+  }
+  65% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateX(180%) skewX(-20deg);
+    opacity: 0;
+  }
+}
+
+@keyframes logoBreath {
+  0% {
+    transform: scale(0.92);
+    opacity: 0;
+    filter: brightness(0.75);
+  }
+  18% {
+    transform: scale(1);
+    opacity: 1;
+    filter: brightness(1.06);
+  }
+  55% {
+    transform: scale(1.035);
+    opacity: 1;
+    filter: brightness(1.1);
+  }
+  88% {
+    transform: scale(1.015);
+    opacity: 1;
+    filter: brightness(1.02);
+  }
+  100% {
+    transform: scale(1.06);
+    opacity: 0;
+    filter: brightness(1.15);
+  }
+}
+
+.animate-gold-sheen {
+  animation: goldSheen 3.2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+.animate-logo-seven {
+  animation: logoBreath 7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-gold-sheen,
+  .animate-logo-seven {
+    animation: none;
+  }
+}

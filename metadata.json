@@ -1,0 +1,6 @@
+{
+  "name": "Zioelite Luxury Hotel",
+  "description": "Stay Luxury, Feel at Home. Official reservation platform for Zioelite Luxury Hotel in Redemption Estate, Nsukara, Uyo, Akwa Ibom State, Nigeria — featuring 12 curated suites, VIP Bar, Restaurant, Bush Bar, real-time notifications, offline booking support, and PMS sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
